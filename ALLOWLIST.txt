@@ -1,0 +1,11 @@
+# what the tarball actually contains
+agent/cli.mjs
+agent/mcp-server.mjs
+sdk/aipay-watch/**
+package.json
+
+# what the bundler may inline (compiled into the two .mjs files, never shipped as files)
+agent/**
+src/lib/**
+sdk/aipay-watch/src/**
+# entry points: agent/cli.ts, agent/mcp-server.ts

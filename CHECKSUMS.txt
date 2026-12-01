@@ -1,0 +1,5 @@
+3a3ff7d23e0dbcc8ccdeec57f3394a6696d76064e36977efcbb824780c9e95b0  aipay-agent-1.38.0.tgz
+471e9be7ac1d027216dacc6abe2a220fca94945d7d5da81afc1b4ef09627c07a  aipay-watch-0.3.0.tgz
+30048aa6b9a2f99c1fd03462c2d4a7bef1bc8058de7231c16f6422623846531c  aipay-examples-1.38.0.tgz
+6f18bade16ccec2802a65357dc4bdd0f4bab6e25bcce2c88dfa005a01db474f9  install.sh
+3828b89fd760dafa2298c9ab4c138037e7e7db06e375910331de4dff8e707dda  install-sdk.sh

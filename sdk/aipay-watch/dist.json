@@ -1,0 +1,102 @@
+{
+  "schema": "aipay-watch-distribution-v1",
+  "name": "aipay-watch",
+  "version": "0.3.0",
+  "node": ">=22.18",
+  "generated_at": "2026-12-01T09:15:59.642Z",
+  "tarball": {
+    "url": "https://aipay.im/downloads/aipay-watch-0.3.0.tgz",
+    "file": "aipay-watch-0.3.0.tgz",
+    "sha256": "471e9be7ac1d027216dacc6abe2a220fca94945d7d5da81afc1b4ef09627c07a",
+    "bytes": 17020,
+    "root": "package/"
+  },
+  "entries": {
+    "cli": "package/bin/aipay-watch.mjs"
+  },
+  "source": {
+    "repo": "https://github.com/AiPAY-IM/aipay-agent",
+    "dir": "sdk/aipay-watch"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5733,
+      "sha256": "f473a15821dda2bfe019abfda00004adfe90b720d03ce5a60ee4a332a85d6439"
+    },
+    {
+      "path": "bin/aipay-watch.mjs",
+      "bytes": 7782,
+      "sha256": "c58dd3e849a2d16801a05a696e1161a1cfe9ee9a357e16dca6123af21300b6f9"
+    },
+    {
+      "path": "package.json",
+      "bytes": 529,
+      "sha256": "49bc7c407e9280509fc0eb991f779312161b83b8cac5b784487189138d3f4eb0"
+    },
+    {
+      "path": "src/api.mjs",
+      "bytes": 3881,
+      "sha256": "0414373f8ebea4c9e63cd88ee7676d774402888fff250a585eebc4ea12e68f9a"
+    },
+    {
+      "path": "src/evm.mjs",
+      "bytes": 4191,
+      "sha256": "59c61e4960406ebd79f5656bc4056fd22f9028aa567152c0a66ef99520be5ed5"
+    },
+    {
+      "path": "src/index.mjs",
+      "bytes": 584,
+      "sha256": "4d94ebe621fd0bce40854bbb0320686cfa5ef5a89a48142c71379f3f316d55d1"
+    },
+    {
+      "path": "src/solana.mjs",
+      "bytes": 4510,
+      "sha256": "3fe1fa360a3512e375f353e3c7ce05c988e7ee16e4261e3a72f235b5024b50d9"
+    },
+    {
+      "path": "src/tron.mjs",
+      "bytes": 11407,
+      "sha256": "2016fc8932043f00566d5e15d6feae0385f03c728563753e680d604514d2e53d"
+    },
+    {
+      "path": "src/watch.mjs",
+      "bytes": 15579,
+      "sha256": "af907365850c4baca9f6a61c9a567e70d40832f3b0e3a7b1dac06fdc0a43d28b"
+    }
+  ],
+  "policy": {
+    "mode": "allowlist",
+    "allow_paths": [
+      "sdk/aipay-watch/{package.json,README.md,bin/*.mjs,src/*.mjs}"
+    ],
+    "deny_paths": [
+      "(^|\\/)node_modules(\\/|$)",
+      "(^|\\/)\\.env",
+      "(^|\\/)\\.git(\\/|$)",
+      "(^|\\/)\\.aipay",
+      "(^|\\/)\\.npmrc$",
+      "(^|\\/)\\.netrc$",
+      "(^|\\/)(state|keystore|approval)\\.json$",
+      "\\.tgz$",
+      "\\.log$"
+    ],
+    "deny_content": [
+      "github_pat",
+      "openai_key",
+      "nvidia_key",
+      "pem_block",
+      "telegram_bot",
+      "cloudflare_token",
+      "internal_secret",
+      "merchant_key"
+    ],
+    "note": "The SDK can only report a transaction hash; the server still verifies it. Nothing here holds a key or moves funds."
+  },
+  "usage": {
+    "install": "bash install-sdk.sh   # AIPAY_WATCH_VERSION=<v>",
+    "run": "node package/bin/aipay-watch.mjs --api-key aipay_sk_… --rpc bsc=https://your-node",
+    "read_only": "add --read-only to report nothing and only print what it finds",
+    "confirm": "POST /v1/orders/:reference/confirm {txHash} — 200 confirmed, 202 not deep enough, 409 does not pay this order"
+  }
+}

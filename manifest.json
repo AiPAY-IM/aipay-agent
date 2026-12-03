@@ -1,14 +1,14 @@
 {
   "schema": "aipay-agent-distribution-v2",
   "name": "aipay-agent",
-  "version": "1.38.0",
-  "generated_at": "2026-12-01T09:16:01.117Z",
+  "version": "1.39.0",
+  "generated_at": "2026-12-03T16:05:05.371Z",
   "node": ">=22.18",
   "tarball": {
-    "url": "https://aipay.im/downloads/aipay-agent-1.38.0.tgz",
-    "file": "aipay-agent-1.38.0.tgz",
-    "sha256": "3a3ff7d23e0dbcc8ccdeec57f3394a6696d76064e36977efcbb824780c9e95b0",
-    "bytes": 308225,
+    "url": "https://aipay.im/downloads/aipay-agent-1.39.0.tgz",
+    "file": "aipay-agent-1.39.0.tgz",
+    "sha256": "88e32af77523e7fb309449f85b1aa5d62c2bd6a5c69fd70ffcb64f88c80e4577",
+    "bytes": 313184,
     "root": "package/"
   },
   "entries": {
@@ -25,9 +25,12 @@
     "aipay_chains_list",
     "aipay_cloud_orders_cancel",
     "aipay_cloud_orders_create",
+    "aipay_cloud_orders_evidence",
     "aipay_cloud_orders_get",
     "aipay_cloud_orders_list",
+    "aipay_cloud_orders_replay",
     "aipay_cloud_profile_get",
+    "aipay_cloud_stats",
     "aipay_escalations_deny",
     "aipay_escalations_get",
     "aipay_escalations_list",
@@ -59,26 +62,26 @@
   ],
   "examples": {
     "tarball": {
-      "url": "https://aipay.im/downloads/aipay-examples-1.38.0.tgz",
-      "file": "aipay-examples-1.38.0.tgz",
-      "sha256": "30048aa6b9a2f99c1fd03462c2d4a7bef1bc8058de7231c16f6422623846531c",
-      "bytes": 23339
+      "url": "https://aipay.im/downloads/aipay-examples-1.39.0.tgz",
+      "file": "aipay-examples-1.39.0.tgz",
+      "sha256": "9619a64aa87411858b31b79e61f0df00a1fe720aa8a3013d1e8c0fc825213b23",
+      "bytes": 27136
     },
     "files": [
       {
         "path": "examples/merchant-node/README.md",
-        "bytes": 2628,
-        "sha256": "4388ea145977bed3a9e21aa34734f538e99997dee2304b3807f472a39c6cfdca"
+        "bytes": 3483,
+        "sha256": "51ec52748216690e76727b182b6c08246265c05858ffb73c04736acb152906b9"
       },
       {
         "path": "examples/merchant-node/aipay.mjs",
-        "bytes": 10740,
-        "sha256": "ef07609d9bfd55fa0fab466618b3cde6e2262bbd5b1b7ce2d8ebd0756585e9d5"
+        "bytes": 12274,
+        "sha256": "89a35c0df033b45be60d62afa3e08a0d51134e7fc251e76eb9bc3919a9498f47"
       },
       {
         "path": "examples/merchant-node/aipay.test.mjs",
-        "bytes": 10277,
-        "sha256": "0c50b617a6ad5b3c52119873d8fe60ec99a794f0afc45a8d70badecb82896cab"
+        "bytes": 11815,
+        "sha256": "b3efad618bf04b2a103f775ae1e38764b9d2b3f538e6e594ab92dd51b571e44f"
       },
       {
         "path": "examples/merchant-node/demo.mjs",
@@ -87,13 +90,13 @@
       },
       {
         "path": "examples/merchant-python/README.md",
-        "bytes": 2498,
-        "sha256": "c115bf46ad5aabc895de5be86012895b4117a418880bf6576d4080dc3b25e550"
+        "bytes": 3080,
+        "sha256": "9bd78a44758f202b2255d30addcd08d4b4d3bd990054731f45b2fbbd6db191a9"
       },
       {
         "path": "examples/merchant-python/aipay.py",
-        "bytes": 11486,
-        "sha256": "729ef893b052a5915f77068a18ffe4e98964ebe896e2596a5f71e476803818ad"
+        "bytes": 13151,
+        "sha256": "6271f903fa2a8c4fdf57386eb9c2617fd3a5141009f493925f1596a786f829f7"
       },
       {
         "path": "examples/merchant-python/demo.py",
@@ -102,8 +105,8 @@
       },
       {
         "path": "examples/merchant-python/selfcheck.py",
-        "bytes": 9107,
-        "sha256": "0892027f5b63cb392613f7795926895aaebcb2f202d8679be7f486cb23cea16c"
+        "bytes": 11731,
+        "sha256": "81316e3f32cf3ad89fa13afc04f17dc0aae4a4394c22d93f1093e97679879c34"
       },
       {
         "path": "examples/platform-node/README.md",
@@ -140,7 +143,7 @@
       "agent/cli.ts",
       "agent/mcp-server.ts"
     ],
-    "inlined_modules": 74,
+    "inlined_modules": 75,
     "inlined_vendored_files": 17,
     "inlined_vendored_packages": [
       "@noble/hashes",
@@ -204,18 +207,18 @@
   "files": [
     {
       "path": "agent/cli.mjs",
-      "bytes": 689866,
-      "sha256": "8c386448aa446499ca7b528437f407203399dd5e4535d3fa2c82bb3a76424dd3"
+      "bytes": 699875,
+      "sha256": "f253aaca6b4c8be4590c21de46e709a9dc85e844294f509eadb297bd302695a7"
     },
     {
       "path": "agent/mcp-server.mjs",
-      "bytes": 578542,
-      "sha256": "f4d99ea1efc2a97370c12f0c69a34a2f8fab72c4eb2bde23992ddad38c6e4c20"
+      "bytes": 587957,
+      "sha256": "d06e82d4e12366eb3a353716631a1040959b3b0fde26ccaa377b1746423468ce"
     },
     {
       "path": "package.json",
       "bytes": 503,
-      "sha256": "fb67a765fe366d6cd35d9a5c9137846485b6bad5e1cd365e0d4863fb8bf24316"
+      "sha256": "7bcf031aae88868f616de0ee63d55b48033c479e2bb899cc219e31b12dd15c27"
     },
     {
       "path": "sdk/aipay-watch/README.md",
@@ -383,7 +386,7 @@
       {
         "path": "CHECKSUMS.txt",
         "bytes": 427,
-        "sha256": "071029f6d5a9a32c76ea79be9b654f99502eed7cd94765a361fe83d78e74fd2e"
+        "sha256": "0e334f9537ae4f2c40db581a8207de625d37321e9cc658d249092afaab3bd376"
       },
       {
         "path": "DENYLIST.txt",
@@ -418,7 +421,7 @@
       {
         "path": "sdk/aipay-watch/dist.json",
         "bytes": 3057,
-        "sha256": "d304b70a0c8af608b4299770d10f171a3fb173e3a1e582d8fb19f1cbc840acec"
+        "sha256": "ead605b676401dd7cb412b9f03088f380e3f207687ca94af9bd0c4f55ccb17f1"
       },
       {
         "path": "sdk/aipay-watch/package.json",

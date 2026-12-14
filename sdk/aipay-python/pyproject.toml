@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aipay"
+version = "0.1.0"
+description = "Read-only reconciliation client and webhook verifier for AIPAY (stdlib only)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["aipay", "payments", "reconciliation", "webhook", "hmac"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Typing :: Typed",
+]
+# Deliberately empty: the package must run on a bare interpreter.
+dependencies = []
+
+[tool.setuptools]
+packages = ["aipay"]
+
+[tool.setuptools.package-data]
+aipay = ["py.typed"]

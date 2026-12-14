@@ -1,4 +1,5 @@
 {
+  "_note": "Keep the entry for your platform and delete the other one. `you` is a placeholder for your home directory.",
   "mcpServers": {
     "aipay": {
       "command": "node",
@@ -7,6 +8,16 @@
       ],
       "env": {
         "AIPAY_AGENT_HOME": "/home/you/.aipay/agent",
+        "AIPAY_AGENT_PASSPHRASE": "set-in-your-environment"
+      }
+    },
+    "aipay-windows": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\you\\.aipay\\agent-dist\\package\\agent\\mcp-server.mjs"
+      ],
+      "env": {
+        "AIPAY_AGENT_HOME": "C:\\Users\\you\\.aipay\\agent",
         "AIPAY_AGENT_PASSPHRASE": "set-in-your-environment"
       }
     }

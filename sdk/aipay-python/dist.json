@@ -1,0 +1,125 @@
+{
+  "schema": "aipay-python-distribution-v1",
+  "name": "aipay",
+  "version": "0.1.0",
+  "python": ">=3.8",
+  "generated_at": "2026-12-14T10:17:51.203Z",
+  "tarball": {
+    "url": "https://aipay.im/downloads/python/aipay-0.1.0.tar.gz",
+    "file": "aipay-0.1.0.tar.gz",
+    "sha256": "f24408f335d147f31e1df0dc592854a4e0bcab2661d90e96433a27ecee2cb4bf",
+    "bytes": 24438,
+    "root": "aipay-0.1.0/"
+  },
+  "source": {
+    "repo": "https://github.com/AiPAY-IM/aipay-agent",
+    "dir": "sdk/aipay-python"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7860,
+      "sha256": "bd09e570940b611920b6092517081720c5c5eb5b7f570b241e05d6047ab8a07b"
+    },
+    {
+      "path": "aipay/__init__.py",
+      "bytes": 1795,
+      "sha256": "e6a57f0f658fde4a20b8ea7335aeb9d274dcca29956c0514621812605549c1ac"
+    },
+    {
+      "path": "aipay/__main__.py",
+      "bytes": 9456,
+      "sha256": "c65387f227148d80e28c723c77ba8de926c9a5f31c682c5cc3a37772d7dc0026"
+    },
+    {
+      "path": "aipay/amounts.py",
+      "bytes": 7002,
+      "sha256": "a3b44e7f5c1016ce44fea3aaad2c313a81159b3c710f76cd4e11160369b0fdca"
+    },
+    {
+      "path": "aipay/client.py",
+      "bytes": 22186,
+      "sha256": "8e3be59df83e9b1b56f1a1b484a157f01df69d3cd0004ead5183cd5eef2fbfd1"
+    },
+    {
+      "path": "aipay/errors.py",
+      "bytes": 3415,
+      "sha256": "8cacf992080fb9d90403ac5ed61a0af156095d57efbba8686382df4b851a381b"
+    },
+    {
+      "path": "aipay/py.typed",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "aipay/webhooks.py",
+      "bytes": 9278,
+      "sha256": "f2b11214d632e725bd5498bab31b6fbd3b3af815081343fc391fa9edf573e9e5"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 721,
+      "sha256": "50e02adfeb1e9dcecf0e74e924bf9bf43a01009f8ff075a4c145f622b9da4ae9"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_amounts.py",
+      "bytes": 5125,
+      "sha256": "2e14421cdf5cd379954035134ea72ab00bca7404c2c3e0011ec7433f98a2df3b"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "bytes": 3804,
+      "sha256": "4feec2561909fb40640f07a2d6e843ec9bd7742e8a769cc1f98d7528236558b8"
+    },
+    {
+      "path": "tests/test_client.py",
+      "bytes": 11321,
+      "sha256": "ccf727e3e12efb904b5be6a264a7ed3712f0a3fe3ca2060c644a48483ba27fdb"
+    },
+    {
+      "path": "tests/test_webhooks.py",
+      "bytes": 8780,
+      "sha256": "1ed68012985e32a85f5093b302375ce49e2d07b5ac67013d225dcbb6f9737d82"
+    }
+  ],
+  "policy": {
+    "mode": "allowlist",
+    "allow_paths": [
+      "sdk/aipay-python/{pyproject.toml,README.md,aipay/*.py,aipay/py.typed,tests/*.py}"
+    ],
+    "deny_paths": [
+      "(^|\\/)node_modules(\\/|$)",
+      "(^|\\/)\\.env",
+      "(^|\\/)\\.git(\\/|$)",
+      "(^|\\/)\\.aipay",
+      "(^|\\/)\\.npmrc$",
+      "(^|\\/)\\.netrc$",
+      "(^|\\/)(state|keystore|approval)\\.json$",
+      "\\.tgz$",
+      "\\.log$"
+    ],
+    "deny_content": [
+      "github_pat",
+      "openai_key",
+      "nvidia_key",
+      "pem_block",
+      "telegram_bot",
+      "cloudflare_token",
+      "internal_secret",
+      "merchant_key"
+    ]
+  },
+  "usage": {
+    "verify": "curl -fsSLO https://aipay.im/downloads/python/aipay-0.1.0.tar.gz && sha256sum -c aipay-0.1.0.tar.gz.sha256",
+    "install": "pip install ./aipay-0.1.0.tar.gz",
+    "offline_install": "pip install --no-build-isolation ./aipay-0.1.0.tar.gz   # when PyPI is unreachable",
+    "without_pip": "tar xf aipay-0.1.0.tar.gz && PYTHONPATH=aipay-0.1.0 python3 your_job.py",
+    "tests": "cd aipay-0.1.0 && python3 -m unittest discover -s tests -t .",
+    "read_only": "Reads (profile, orders, stats, payouts, CSV) plus webhook verification. There is no confirm, no pay and no key handling."
+  }
+}

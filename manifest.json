@@ -1,14 +1,14 @@
 {
   "schema": "aipay-agent-distribution-v2",
   "name": "aipay-agent",
-  "version": "1.59.0",
-  "generated_at": "2026-12-14T10:17:54.834Z",
+  "version": "1.59.1",
+  "generated_at": "2026-12-14T11:17:16.440Z",
   "node": ">=22.18",
   "tarball": {
-    "url": "https://aipay.im/downloads/aipay-agent-1.59.0.tgz",
-    "file": "aipay-agent-1.59.0.tgz",
-    "sha256": "87ca6bbcf91accf64c4fe62fa5f308a9e9d9891c616388db0f45d4c443368a05",
-    "bytes": 332837,
+    "url": "https://aipay.im/downloads/aipay-agent-1.59.1.tgz",
+    "file": "aipay-agent-1.59.1.tgz",
+    "sha256": "6a5e8253905166544571f07967ef96801fe23e1ff3b0c934a58ff1a4061f2332",
+    "bytes": 332852,
     "root": "package/"
   },
   "entries": {
@@ -62,8 +62,8 @@
   ],
   "examples": {
     "tarball": {
-      "url": "https://aipay.im/downloads/aipay-examples-1.59.0.tgz",
-      "file": "aipay-examples-1.59.0.tgz",
+      "url": "https://aipay.im/downloads/aipay-examples-1.59.1.tgz",
+      "file": "aipay-examples-1.59.1.tgz",
       "sha256": "9619a64aa87411858b31b79e61f0df00a1fe720aa8a3013d1e8c0fc825213b23",
       "bytes": 27136
     },
@@ -210,18 +210,18 @@
   "files": [
     {
       "path": "agent/cli.mjs",
-      "bytes": 744143,
-      "sha256": "b8b9af205e0b48ad171a6bfd4f6d53a8575ea4be3911027509448fd0247ad0c5"
+      "bytes": 744151,
+      "sha256": "2b56f7ef0dc5205a1182d905c7fc7df2a8489d41a781a1381cc86680ccf5aefa"
     },
     {
       "path": "agent/mcp-server.mjs",
-      "bytes": 617725,
-      "sha256": "7191010c76ddce007c02378e40f8940ebebe2d1c22a31e1178ca7c123252cbee"
+      "bytes": 617733,
+      "sha256": "12c7a5a035a41f2b75f065630865dfb3204919c52c448d7108417f6d8bd1d4c8"
     },
     {
       "path": "package.json",
       "bytes": 524,
-      "sha256": "01005105fb7147b780bb8954c84af69983f17d26cc03b956cbf21d4541194ed5"
+      "sha256": "f43de79aade56a56c3d50cddc4b08ba290dd58e18ce675777866172808abebd3"
     },
     {
       "path": "sdk/aipay-watch/README.md",
@@ -389,7 +389,7 @@
       {
         "path": "CHECKSUMS.txt",
         "bytes": 427,
-        "sha256": "a7ffa42ff4d2764fa5c2b00310afc4517d9ce51939f63aa7e58aa90b53842a66"
+        "sha256": "01be3abf3fc1dcefe524097d9351084294639506081d356ead3f676b78d8dfa1"
       },
       {
         "path": "DENYLIST.txt",
@@ -454,7 +454,7 @@
       {
         "path": "sdk/aipay-python/dist.json",
         "bytes": 3893,
-        "sha256": "88265de3263872a79529f08ac30d1821429f6bb33abf1eeae03cf23e54e5f3df"
+        "sha256": "d6250966529a454ced48cad44ff0fdf0341037eefa6ae8ffc25e53230bfd8c13"
       },
       {
         "path": "sdk/aipay-python/pyproject.toml",
@@ -499,7 +499,7 @@
       {
         "path": "sdk/aipay-watch/dist.json",
         "bytes": 3057,
-        "sha256": "b4db16a30a5aa77d1c2b86a7222820be505f6def58e29500a3885b81af969268"
+        "sha256": "c3c18131e6b16dabcb1375546c6ade38912d98ad68f36f46b4654946535aa885"
       },
       {
         "path": "sdk/aipay-watch/package.json",

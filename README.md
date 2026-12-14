@@ -51,7 +51,8 @@ node "$HOME/.aipay/agent-dist/package/agent/cli.mjs" keystore init --generate
 node "$HOME/.aipay/agent-dist/package/agent/cli.mjs" address
 ```
 
-Register the MCP server (stdio) with your client — see `mcp.example.json`:
+Register the MCP server (stdio) with your client — `mcp.example.json` has both
+the POSIX and the Windows entry (delete the one that is not yours):
 
 ```json
 {
@@ -64,6 +65,11 @@ Register the MCP server (stdio) with your client — see `mcp.example.json`:
   }
 }
 ```
+
+On Windows the same entry is `C:\\Users\\you\\.aipay\\agent-dist\\package\\agent\\mcp-server.mjs`
+(backslashes doubled because it is JSON) with `%USERPROFILE%` in place of
+`/home/you`. Nothing else changes: the keystore, the passphrase and the tools are
+the same on both.
 
 ## What is *not* here
 

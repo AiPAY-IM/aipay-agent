@@ -1,14 +1,14 @@
 {
   "schema": "aipay-agent-distribution-v2",
   "name": "aipay-agent",
-  "version": "1.64.0",
-  "generated_at": "2026-12-15T13:55:56.273Z",
+  "version": "1.64.2",
+  "generated_at": "2026-12-16T03:39:41.893Z",
   "node": ">=22.18",
   "tarball": {
-    "url": "https://aipay.im/downloads/aipay-agent-1.64.0.tgz",
-    "file": "aipay-agent-1.64.0.tgz",
-    "sha256": "6d4276874688574f2b6cb430a1d76817d931059f2c67f6d24cd3253164cfa869",
-    "bytes": 332851,
+    "url": "https://aipay.im/downloads/aipay-agent-1.64.2.tgz",
+    "file": "aipay-agent-1.64.2.tgz",
+    "sha256": "07c15cda9ad8178d6b8bff08514ab47654fa205a443689afdd81b45d7b85b884",
+    "bytes": 332852,
     "root": "package/"
   },
   "entries": {
@@ -62,8 +62,8 @@
   ],
   "examples": {
     "tarball": {
-      "url": "https://aipay.im/downloads/aipay-examples-1.64.0.tgz",
-      "file": "aipay-examples-1.64.0.tgz",
+      "url": "https://aipay.im/downloads/aipay-examples-1.64.2.tgz",
+      "file": "aipay-examples-1.64.2.tgz",
       "sha256": "9619a64aa87411858b31b79e61f0df00a1fe720aa8a3013d1e8c0fc825213b23",
       "bytes": 27136
     },
@@ -221,7 +221,7 @@
     {
       "path": "package.json",
       "bytes": 524,
-      "sha256": "a6d19d5c613191b664bf8a3e260d49b04d83085add488f450ba82f5aab45fb9b"
+      "sha256": "aed9c634220b6e10734fa3491d37fb62b413c61ce8050ba3a61383514bfd40a5"
     },
     {
       "path": "sdk/aipay-watch/README.md",
@@ -389,7 +389,7 @@
       {
         "path": "CHECKSUMS.txt",
         "bytes": 427,
-        "sha256": "9ffc8e3cb627168f09dfaa46ee6796a7176e28c633ac94fd1b286fa503b16cb4"
+        "sha256": "7b661003507daa5539c86f6ace0d0ed6843edf07276eb22e0295a66784ae2a15"
       },
       {
         "path": "DENYLIST.txt",
@@ -454,7 +454,7 @@
       {
         "path": "sdk/aipay-python/dist.json",
         "bytes": 3893,
-        "sha256": "7341b668a1210175815f987aec3609212a44053d225f58b043bf07d2ed167630"
+        "sha256": "cb6fe3d932dad92ab8e697e6ae1b0c4369cca4e8d0c96da6a98cda3b26566747"
       },
       {
         "path": "sdk/aipay-python/pyproject.toml",
@@ -499,7 +499,7 @@
       {
         "path": "sdk/aipay-watch/dist.json",
         "bytes": 3057,
-        "sha256": "b82d035348f1f328c7aadc835065174614ea2f7140d0a67016b03e8cc73de0ae"
+        "sha256": "4f5297a974459c9fb9ae51dd0a79267858daecdcc0402652845a3895620f88aa"
       },
       {
         "path": "sdk/aipay-watch/package.json",

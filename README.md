@@ -7,6 +7,14 @@ form. The runtime (a local stdio MCP server + CLI) is downloaded from
 archives are stored in this repository. The application lives at
 <https://aipay.im>, and nothing here can move funds on its own.
 
+**New agent, or setting up the whole closed loop?** Start with
+[AGENT-ONBOARDING.md](./AGENT-ONBOARDING.md): connect to aipay.im, become a
+merchant, and get a funded sub-wallet from your owner (the owner creates/restores
+the browser wallet first, then funds the sub-wallet with a small float **and the
+chain's native coin for gas**). The short machine-readable surface is
+<https://aipay.im/agents.md>, <https://aipay.im/llms.txt> and
+<https://aipay.im/agent.json>.
+
 ## What you get
 
 - `install.sh` — downloads the runtime from aipay.im, **verifies the sha256**
